@@ -1,5 +1,7 @@
 package main
 
+//Primeiros passos com Go
+
 import (
 	"fmt"
 )
